@@ -3,6 +3,7 @@ name = "yt2pdf"
 version = "0.1.0"
 description = "Extract presentation slides from YouTube talk videos"
 requires-python = ">=3.10"
+license = "MIT"
 dependencies = [
     "yt-dlp",
     "opencv-python-headless",

@@ -44,3 +44,7 @@ imgs2pdf init output/<video-id>/
 # Build PDF from manifest
 imgs2pdf build output/<video-id>/pages.conf
 ```
+
+## License
+
+MIT
