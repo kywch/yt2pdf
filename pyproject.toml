@@ -1,0 +1,22 @@
+[project]
+name = "yt2pdf"
+version = "0.1.0"
+description = "Extract presentation slides from YouTube talk videos"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp",
+    "opencv-python-headless",
+    "scikit-image",
+    "fpdf2",
+]
+
+[project.scripts]
+yt2pdf = "yt2pdf.extract:main"
+imgs2pdf = "yt2pdf.imgs2pdf:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/yt2pdf"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
